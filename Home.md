@@ -2,6 +2,7 @@ Welcome to the drupal-dojo wiki!
 
 ### Resources
 
+* Reference Open Social user guide - http://lets.getopensocial.com/manual-group
 * GitHub - https://github.com/DrupalOpenLearning/drupaldojo
 * drupal.org - TBD
 * Drupal group - https://groups.drupal.org/drupaldojo
