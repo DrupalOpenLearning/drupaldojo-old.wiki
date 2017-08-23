@@ -11,3 +11,4 @@ Welcome to the drupal-dojo wiki!
 * YouTube- https://www.youtube.com/user/DrupalDojo
 * Twitter - https://twitter.com/drupaldojo
 * Slack #drupaldojo on https://drupalslack.herokuapp.com/ 
+* Getting setp with Twitch https://github.com/DrupalOpenLearning/drupaldojo/wiki/Setting-up-your-Twitch-and-OBS-for-stream-recording
