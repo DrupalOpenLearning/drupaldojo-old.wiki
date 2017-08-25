@@ -1,3 +1,5 @@
+## Phase I
+
 * Global  elements:   
   * Navigation  
   * Header  
@@ -12,8 +14,13 @@
 * Sponsors - Lists individuals, organizations or companies who have sponsored some part of the Dojo and/or related lessons, sessions and projects.
   * Corporate sponsors - Link to detail page with logo, company description, and members.
   * Individual sponsors  - Link to detail page with badge and description.
-* Classifieds - Lists  all  posted  classified  ads.  Only  ads  flagged  as  “public”  should  be  viewable  to  anonymous  users.  
 *  Discussions   - A  set  of  moderated  message board  forums 
 * About - General  information  about  the  program
 * Volunteer/Get Involved - Information regarding how to get involved and contribute. 
 * Contact - A  Web‐based  contact  form  that  allows  anonymous users  to  e‐mail  program  staff 
+
+
+## Phase II
+We may add the following after initial relaunch 
+
+* Job Board/Classifieds - Lists  all  posted  classified  ads.  Only  ads  flagged  as  “public”  should  be  viewable  to  anonymous  users.  
