@@ -14,3 +14,15 @@ Fields
   - inline list of bookmarks
   - inline list of code pastes
 - Sponsor credits
+
+## Groups
+
+### Meetup
+- Address
+- Description 
+- Group Image 
+- Location name
+
+### Program
+- Description 
+- Group Image 
