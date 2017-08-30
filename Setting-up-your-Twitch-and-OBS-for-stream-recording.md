@@ -59,10 +59,12 @@
 <p><strong>Twitch.TV Settings:</strong></p>
 
 <p>Sign in and go to&nbsp;https://www.twitch.tv/settings/channel about half way down this page we will find an option to <strong>archive the stream</strong> we want to enable this option.&nbsp;</p>
+
 ![](http://www.danielpickering.co.uk/sites/default/files/inline-images/7_0.png)
 
 
 <p>Now under security&nbsp;https://www.twitch.tv/settings/security make sure you have the stream set so that others can export your video.</p>
+
 ![](http://www.danielpickering.co.uk/sites/default/files/inline-images/8_0.png)
 
 
