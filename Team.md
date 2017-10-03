@@ -11,20 +11,29 @@
 - Apprentice / Intern (Drupal Dojo / Open Social) - TBD
 - Budgeted time estimate – TBD
 
-### Themer / Front-end developer
+### Technical Lead / Site Architect
 #### Responsibilities
-- Test cross-browser, cross-platform, and/or cross-device compatibility for inconsistencies
-- Create custom theme or subtheme
+- Establish the high-level development strategy through module selection and configuration
+- Focus on sitewide concerns such as integration, scalability, performance, and security
 
 #### Who 
 - Adviser / Mentor (Drupal Dojo / Open Social)  - TBD
 - Apprentice / Intern (Drupal Dojo / Open Social)  - TBD
 - Budgeted time estimate – TBD
 
-### Technical Lead / Site Architect
+### Technology Manager/SysAdmin
 #### Responsibilities
-- Establish the high-level development strategy through module selection and configuration
-- Focus on sitewide concerns such as integration, scalability, performance, and security
+- Managing Drupal Dojo on Pantheon
+
+#### Who 
+- Adviser / Mentor (Drupal Dojo / Open Social on Pantheon)  - TBD
+- Apprentice / Intern (Drupal Dojo / Open Social on Pantheon) - TBD
+- Budgeted time estimate – TBD
+
+### Themer / Front-end developer
+#### Responsibilities
+- Test cross-browser, cross-platform, and/or cross-device compatibility for inconsistencies
+- Create custom theme or subtheme
 
 #### Who 
 - Adviser / Mentor (Drupal Dojo / Open Social)  - TBD
@@ -43,12 +52,13 @@
 - Apprentice / Intern (Drupal Dojo / Open Social)  - TBD
 - Budgeted time estimate – TBD
 
-### Technology Manager/SysAdmin
+### Webmaster
 #### Responsibilities
-- Managing Drupal Dojo on Pantheon
+- Manages content and users
 
 #### Who 
-- Adviser / Mentor (Drupal Dojo / Open Social on Pantheon)  - TBD
-- Apprentice / Intern (Drupal Dojo / Open Social on Pantheon) - TBD
+- Adviser / Mentor - TBD
+- Apprentice / Intern - TBD
 - Budgeted time estimate – TBD
+
 
