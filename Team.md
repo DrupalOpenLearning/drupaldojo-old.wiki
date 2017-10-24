@@ -53,12 +53,19 @@
 - Apprentice / Intern (Drupal Dojo / Open Social)  - TBD
 - Budgeted time estimate – TBD
 
-### Webmaster
-#### Responsibilities
-- Manages content and users
-
 #### Who 
 - Adviser / Mentor - TBD
+- Apprentice / Intern - TBD
+- Budgeted time estimate – TBD
+
+## Social Media / Outreach & Branding 
+#### Responsibilities
+- Seeks sponsors for Drupal Dojo project
+- In charge of fundraising for the collective
+- Manages social media accounts of Drupal Dojo. 
+
+#### Who 
+- Adviser / Mentor  - TBD
 - Apprentice / Intern - TBD
 - Budgeted time estimate – TBD
 
