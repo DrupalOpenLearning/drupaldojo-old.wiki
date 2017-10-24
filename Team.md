@@ -58,7 +58,7 @@
 - Apprentice / Intern - TBD
 - Budgeted time estimate – TBD
 
-## Social Media / Outreach & Branding 
+### Social Media / Outreach & Branding 
 #### Responsibilities
 - Seeks sponsors for Drupal Dojo project
 - In charge of fundraising for the collective
