@@ -14,6 +14,7 @@
 ### Technical Lead / Site Architect
 #### Responsibilities
 - Establish the high-level development strategy through module selection and configuration
+- Guides the direction of the website and acts as an expert of the Open Social platform
 - Focus on sitewide concerns such as integration, scalability, performance, and security
 
 #### Who 
