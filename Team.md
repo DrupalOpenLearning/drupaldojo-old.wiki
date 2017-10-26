@@ -7,7 +7,7 @@
 - Organizes team members and distributes work.
 
 #### Who 
-- Adviser / Mentor (Drupal Dojo / Open Social)  - @cleverton
+- Adviser / Mentor (Drupal Dojo / Open Social)  - @cleverington
 - Apprentice / Intern (Drupal Dojo / Open Social) - TBD
 - Budgeted time estimate – TBD
 
