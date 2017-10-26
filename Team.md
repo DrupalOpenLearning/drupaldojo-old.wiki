@@ -1,5 +1,16 @@
 ## Technology
 
+### Project Manager
+#### Responsibilities
+- Establishes a high-level vision for Drupal Dojo as a whole.
+- Determines where additional help and roles are needed within the Dojo core team.
+- Organizes team members and distributes work.
+
+#### Who 
+- Adviser / Mentor (Drupal Dojo / Open Social)  - @cleverton
+- Apprentice / Intern (Drupal Dojo / Open Social) - TBD
+- Budgeted time estimate – TBD
+
 ### Technical Project Manager
 #### Responsibilities
 - Define resources and schedule for project implementation.
@@ -7,7 +18,7 @@
 - Plan and schedule project deliverables, goals and milestones.
 
 #### Who 
-- Adviser / Mentor (Drupal Dojo / Open Social)  - TBD
+- Adviser / Mentor (Drupal Dojo / Open Social)  - @mmilutinovic1313(?)
 - Apprentice / Intern (Drupal Dojo / Open Social) - TBD
 - Budgeted time estimate – TBD
 
