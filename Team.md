@@ -7,18 +7,7 @@
 - Organizes team members and distributes work.
 
 #### Who 
-- Adviser / Mentor (Drupal Dojo / Open Social)  - @cleverington
-- Apprentice / Intern (Drupal Dojo / Open Social) - TBD
-- Budgeted time estimate – TBD
-
-### Technical Project Manager
-#### Responsibilities
-- Define resources and schedule for project implementation.
-- Define requirements and plan project lifecycle deployment.
-- Plan and schedule project deliverables, goals and milestones.
-
-#### Who 
-- Adviser / Mentor (Drupal Dojo / Open Social)  - @mmilutinovic1313(?)
+- Adviser / Mentor (Drupal Dojo / Open Social)  - Charles Leverington (@cleverington)
 - Apprentice / Intern (Drupal Dojo / Open Social) - TBD
 - Budgeted time estimate – TBD
 
@@ -38,7 +27,7 @@
 - Managing Drupal Dojo on Pantheon
 
 #### Who 
-- Adviser / Mentor (Drupal Dojo / Open Social on Pantheon)  - TBD
+- Adviser / Mentor (Drupal Dojo / Open Social on Pantheon)  -  Charles Leverington (@cleverington)
 - Apprentice / Intern (Drupal Dojo / Open Social on Pantheon) - TBD
 - Budgeted time estimate – TBD
 
