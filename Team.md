@@ -10,8 +10,8 @@ The following activities are necessary to keep both the program and associated w
   * Internal documentation and process docs
   * Plan and schedule project deliverables, goals and milestones.
   * Identify and eliminate blockers for other roles within the group.
-* Who - **Mark Milutinovic (@mmilutinovic1313), Charles Leverington (@cleverington), Gus Austin (@gusaus)** 
-* Budgeted time estimate – 40 hrs /month
+* Who - **Daniel Pickering (@ikit-claw), Charles Leverington (@cleverington), Gus Austin (@gusaus)** 
+* Budgeted time estimate – 80 hrs /month
 
 ## Platform Team
 
