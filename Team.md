@@ -1,22 +1,11 @@
-## Program Managers
-The following activities are necessary to keep both the program and associated website(s) operational and sustainable. The program team is in charge of leading the direction of the Drupal Dojo, recruiting sponsors, and assisting specialty project teams on a high level.
-
-
+### Project Manager
 * Responsibilities
-  * Manages existing programs, directs development work, builds relationships, coordinates effort
-  * Outreach to potential projects, community initiatives, and contributors
-  * Blog posts, newsletters, and other promotional activities
-  * Manages social media account of Drupal Dojo.
-  * Internal documentation and process docs
   * Plan and schedule project deliverables, goals and milestones.
   * Identify and eliminate blockers for other roles within the group.
-* Who - **Daniel Pickering (@ikit-claw), Charles Leverington (@cleverington), Gus Austin (@gusaus)** 
-* Budgeted time estimate – 80 hrs /month
-
-## Platform Team
-
-The Platform Team is responsible for developing and maintaining Open Ulmus platform. This team builds out the core functionality of courses built within Open Ulmus and assists the Specialty Project Teams in getting their systems up and running. This team’s primary goal is to provide technical advice for both the Program Team and the Specialty Project Te
-
+* Who 
+  * Adviser / Mentor (Drupal Dojo / Open Social)  - TBD
+  * Apprentice / Intern (Drupal Dojo / Open Social)  - TBD
+  * Budgeted time estimate – TBD
 
 ### Technical Lead / Site Architect
 * Responsibilities
@@ -55,4 +44,12 @@ The Platform Team is responsible for developing and maintaining Open Ulmus platf
   * Adviser / Mentor (Drupal Dojo / Open Social)  - TBD
   * Apprentice / Intern (Drupal Dojo / Open Social)  - TBD
 * Budgeted time estimate – TBD
+
+### Documentation Lead
+* Responsibilities
+  * Plan, outline, and create documentation and guidelines 
+* Who 
+  * Adviser / Mentor (Drupal Dojo / Open Social)  - TBD
+  * Apprentice / Intern (Drupal Dojo / Open Social)  - TBD
+  * Budgeted time estimate – TBD
 
