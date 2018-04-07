@@ -21,7 +21,7 @@
 * Responsibilities
   * Managing Drupal Dojo on Pantheon
 * Who 
-  * Adviser / Mentor (Drupal Dojo / Open Social on Pantheon)  -  Charles Leverington (@cleverington)
+  * Adviser / Mentor (Drupal Dojo / Open Social on Pantheon)  -  TBD
   * Apprentice / Intern (Drupal Dojo / Open Social on Pantheon) - TBD
   * Budgeted time estimate – TBD
 
